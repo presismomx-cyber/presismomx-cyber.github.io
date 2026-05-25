@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<!-- SEO Meta Tags -->
+<title>Juan Manuel Silva Rodríguez — Silva Research Initiative | MENTELOGICA</title>
+<meta name="description" content="Página oficial de Juan Manuel Silva Rodríguez (Manu Silva). Investigador independiente, autor y emprendedor. Fundador de la Silva Research Initiative y MENTELOGICA. Obras registradas en geofísica especulativa, diseño legislativo, infraestructura energética y narrativa transmedia.">
+<meta name="keywords" content="Juan Manuel Silva Rodríguez, Manu Silva, Silva Research Initiative, MENTELOGICA, Teoría Silva, México Futuro 2026, Nadie Nace Hetero, investigador independiente, CDMX, México, geofísica especulativa, propuestas legislativas">
+<meta name="author" content="Juan Manuel Silva Rodríguez">
+<meta name="robots" content="index, follow">
+
+<!-- Open Graph (redes sociales) -->
+<meta property="og:title" content="Juan Manuel Silva Rodríguez — Silva Research Initiative">
+<meta property="og:description" content="Investigador independiente, autor y creador de marcos de investigación aplicada, especulativa y propuestas legislativas para México.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_MX">
+
+<!-- Schema.org structured data para Google -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Juan Manuel Silva Rodríguez",
+  "alternateName": ["Manu Silva", "MENTELOGICA"],
+  "description": "Investigador independiente, autor y emprendedor. Fundador de la Silva Research Initiative. Campos: investigación especulativa aplicada, diseño legislativo, infraestructura energética, narrativa transmedia.",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Ciudad de México",
+    "addressCountry": "MX"
+  },
+  "sameAs": [
+    "https://www.youtube.com/@MenteLogicaByManuelSilva",
+    "https://github.com/presismomx-cyber"
+  ],
+  "worksFor": {
+    "@type": "Organization",
+    "name": "Silva Research Initiative",
+    "alternateName": "MENTELOGICA"
+  }
+}
+</script>
+
+<style>
+  :root {
+    --dark: #0a0a12;
+    --card: #12121e;
+    --border: #1e1e35;
+    --accent: #6c63ff;
+    --accent2: #00d4aa;
+    --text: #e8e8f0;
+    --muted: #888899;
+    --gold: #f0c060;
+  }
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { background:var(--dark); color:var(--text); font-family:'Segoe UI',system-ui,sans-serif; line-height:1.7; }
+
+  /* HEADER */
+  header {
+    background: linear-gradient(135deg, #0a0a18 0%, #12123a 50%, #0a1220 100%);
+    border-bottom: 1px solid var(--border);
+    padding: 60px 20px 50px;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+  }
+  header::before {
+    content:'';
+    position:absolute; inset:0;
+    background: radial-gradient(ellipse at 30% 50%, rgba(108,99,255,0.12) 0%, transparent 60%),
+                radial-gradient(ellipse at 70% 50%, rgba(0,212,170,0.08) 0%, transparent 60%);
+  }
+  .badge {
+    display:inline-block;
+    background: rgba(108,99,255,0.15);
+    border: 1px solid rgba(108,99,255,0.4);
+    color: #a09df0;
+    font-size:0.72rem;
+    letter-spacing:2px;
+    text-transform:uppercase;
+    padding: 5px 14px;
+    border-radius:20px;
+    margin-bottom:18px;
+  }
+  header h1 {
+    font-size: clamp(1.8rem, 5vw, 3rem);
+    font-weight:700;
+    letter-spacing:-0.5px;
+    margin-bottom:6px;
+    position:relative;
+  }
+  header h1 span { color:var(--accent); }
+  .subtitle {
+    font-size:1rem;
+    color:var(--muted);
+    margin-bottom:10px;
+    position:relative;
+  }
+  .org-line {
+    font-size:0.85rem;
+    color:var(--accent2);
+    letter-spacing:1px;
+    position:relative;
+  }
+  .folio {
+    margin-top:14px;
+    font-size:0.72rem;
+    color:#555568;
+    letter-spacing:1.5px;
+    position:relative;
+  }
+
+  /* NAV */
+  nav {
+    display:flex; flex-wrap:wrap; justify-content:center; gap:8px;
+    padding:18px 20px;
+    background:var(--card);
+    border-bottom:1px solid var(--border);
+    position:sticky; top:0; z-index:100;
+  }
+  nav a {
+    color:var(--muted); text-decoration:none;
+    font-size:0.82rem; letter-spacing:0.5px;
+    padding:6px 14px;
+    border-radius:20px;
+    border:1px solid transparent;
+    transition:all .2s;
+  }
+  nav a:hover { color:var(--text); border-color:var(--border); background:rgba(255,255,255,0.04); }
+
+  /* MAIN */
+  main { max-width:960px; margin:0 auto; padding:40px 20px 80px; }
+
+  section { margin-bottom:56px; }
+  .section-title {
+    font-size:0.72rem;
+    letter-spacing:3px;
+    text-transform:uppercase;
+    color:var(--accent);
+    margin-bottom:20px;
+    padding-bottom:10px;
+    border-bottom:1px solid var(--border);
+  }
+
+  /* BIO */
+  .bio-card {
+    background:var(--card);
+    border:1px solid var(--border);
+    border-radius:12px;
+    padding:28px;
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:24px;
+  }
+  @media(max-width:600px){ .bio-card { grid-template-columns:1fr; } }
+  .bio-card p { color:#b0b0c8; font-size:0.95rem; }
+  .info-list { list-style:none; }
+  .info-list li {
+    display:flex; align-items:flex-start; gap:10px;
+    font-size:0.88rem; color:var(--muted);
+    margin-bottom:10px;
+  }
+  .info-list li strong { color:var(--text); min-width:90px; }
+
+  /* OBRA CARDS */
+  .obras-grid {
+    display:grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap:18px;
+  }
+  .obra-card {
+    background:var(--card);
+    border:1px solid var(--border);
+    border-radius:12px;
+    padding:22px;
+    transition: border-color .2s, transform .2s;
+  }
+  .obra-card:hover { border-color:var(--accent); transform:translateY(-2px); }
+  .obra-tag {
+    font-size:0.68rem;
+    letter-spacing:1.5px;
+    text-transform:uppercase;
+    padding:3px 10px;
+    border-radius:10px;
+    margin-bottom:12px;
+    display:inline-block;
+  }
+  .tag-geo { background:rgba(108,99,255,0.15); color:#a09df0; }
+  .tag-leg { background:rgba(0,212,170,0.12); color:var(--accent2); }
+  .tag-lit { background:rgba(240,192,96,0.12); color:var(--gold); }
+  .tag-tec { background:rgba(255,100,100,0.12); color:#ff9090; }
+  .tag-med { background:rgba(100,180,255,0.12); color:#80c8ff; }
+  .obra-card h3 { font-size:1rem; margin-bottom:8px; }
+  .obra-card p { font-size:0.84rem; color:var(--muted); }
+  .obra-year { font-size:0.75rem; color:#555568; margin-top:10px; }
+
+  /* TABLA */
+  table { width:100%; border-collapse:collapse; font-size:0.84rem; }
+  th { background:rgba(108,99,255,0.1); color:var(--accent); text-align:left; padding:10px 14px; font-size:0.72rem; letter-spacing:1px; text-transform:uppercase; }
+  td { padding:10px 14px; border-bottom:1px solid var(--border); color:#b0b0c8; }
+  tr:hover td { background:rgba(255,255,255,0.02); }
+
+  /* LINKS */
+  .links-row { display:flex; flex-wrap:wrap; gap:12px; }
+  .link-btn {
+    display:inline-flex; align-items:center; gap:8px;
+    padding:10px 20px;
+    border-radius:8px;
+    text-decoration:none;
+    font-size:0.85rem;
+    font-weight:600;
+    letter-spacing:0.5px;
+    transition:opacity .2s;
+    border:1px solid;
+  }
+  .link-btn:hover { opacity:.8; }
+  .btn-yt { background:rgba(255,0,0,0.12); border-color:rgba(255,0,0,0.3); color:#ff7070; }
+  .btn-gh { background:rgba(255,255,255,0.06); border-color:rgba(255,255,255,0.15); color:#ccc; }
+  .btn-kdp { background:rgba(240,192,96,0.1); border-color:rgba(240,192,96,0.3); color:var(--gold); }
+
+  /* LEGAL */
+  .legal-box {
+    background:rgba(108,99,255,0.05);
+    border:1px solid rgba(108,99,255,0.2);
+    border-radius:10px;
+    padding:22px;
+    font-size:0.83rem;
+    color:#9090b0;
+    line-height:1.8;
+  }
+  .legal-box strong { color:var(--text); }
+
+  /* FOOTER */
+  footer {
+    text-align:center;
+    border-top:1px solid var(--border);
+    padding:30px 20px;
+    color:#444458;
+    font-size:0.78rem;
+    letter-spacing:0.5px;
+  }
+  footer span { color:#666680; }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="badge">Registro Oficial SRI-REG-2026-001</div>
+  <h1>Juan Manuel <span>Silva Rodríguez</span></h1>
+  <p class="subtitle">Investigador Independiente · Autor · Emprendedor</p>
+  <p class="org-line">Silva Research Initiative &nbsp;|&nbsp; MENTELOGICA &nbsp;|&nbsp; CDMX, México</p>
+  <p class="folio">Folio: SRI-REG-2026-001 &nbsp;·&nbsp; Fecha: 25 de mayo de 2026</p>
+</header>
+
+<nav>
+  <a href="#bio">Perfil</a>
+  <a href="#obras">Obras</a>
+  <a href="#publicaciones">Publicaciones</a>
+  <a href="#proyectos">Proyectos</a>
+  <a href="#plataformas">Plataformas</a>
+  <a href="#legal">Derechos</a>
+</nav>
+
+<main>
+
+  <!-- BIO -->
+  <section id="bio">
+    <p class="section-title">Perfil del Autor</p>
+    <div class="bio-card">
+      <div>
+        <p>Juan Manuel Silva Rodríguez —conocido como <strong>Manu Silva</strong>— es investigador independiente, autor y emprendedor radicado en Ciudad de México. Desde 2019 desarrolla un cuerpo de trabajo interdisciplinario en los campos de investigación especulativa aplicada, diseño legislativo, infraestructura energética, medios de impacto social y producción de contenido educativo.</p>
+        <br>
+        <p>Su trabajo se caracteriza por un enfoque de sistemas, vocación humanitaria y producción de obra pública de libre acceso. Opera bajo la <strong>Silva Research Initiative (SRI)</strong> y la marca <strong>MENTELOGICA</strong>.</p>
+      </div>
+      <div>
+        <ul class="info-list">
+          <li><strong>Nombre:</strong> Juan Manuel Silva Rodríguez</li>
+          <li><strong>Alias:</strong> Manu Silva / MENTELOGICA</li>
+          <li><strong>Organización:</strong> Silva Research Initiative (SRI)</li>
+          <li><strong>Ciudad:</strong> Col. Buenos Aires, Cuauhtémoc, CDMX</li>
+          <li><strong>YouTube:</strong> @MenteLogicaByManuelSilva</li>
+          <li><strong>GitHub:</strong> presismomx-cyber</li>
+          <li><strong>Editorial:</strong> Amazon KDP</li>
+          <li><strong>Actividad desde:</strong> 2019 — presente</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- OBRAS PRINCIPALES -->
+  <section id="obras">
+    <p class="section-title">Obras Registradas — Marcos Teóricos y Propuestas</p>
+    <div class="obras-grid">
+
+      <div class="obra-card">
+        <span class="obra-tag tag-geo">Geofísica Especulativa</span>
+        <h3>Teoría Silva EPZ-01</h3>
+        <p>Marco de Extracción de Energía Tectónica. Nodos: Yellowstone, Popocatépetl, subducción Cocos. Red Resonante Tectónica y modelo bio-cibernético de frecuencias.</p>
+        <p class="obra-year">Primera divulgación: 2024</p>
+      </div>
+
+      <div class="obra-card">
+        <span class="obra-tag tag-geo">Geofísica · Predicción Sísmica</span>
+        <h3>Teoría Silva Gallo</h3>
+        <p>Marco de predicción sísmica: energía tectónica en un punto gatilla liberación secundaria a ~9,500 km geodésicos en ventana de 52 días. Validado con datos USGS.</p>
+        <p class="obra-year">2024–2026</p>
+      </div>
+
+      <div class="obra-card">
+        <span class="obra-tag tag-tec">Infraestructura Energética</span>
+        <h3>Proyecto NEO RÍO SILVA</h3>
+        <p>Propuesta de infraestructura hidroeléctrica en Sierra Norte de Puebla / Río Orixava. Modelo financiero, soberanía energética comunitaria y documento Bios One VOLT.</p>
+        <p class="obra-year">Enero–Abril 2026</p>
+      </div>
+
+      <div class="obra-card">
+        <span class="obra-tag tag-geo">Análisis Técnico</span>
+        <h3>Análisis Geológico — Yellowstone</h3>
+        <p>Síntesis de datos USGS con modelo analítico original para distribución 3D de depósitos minerales (Au, Ag, Cu, Rh) en la caldera de Yellowstone. Estructura JSON geoespacial original.</p>
+        <p class="obra-year">Mayo 2026</p>
+      </div>
+
+      <div class="obra-card">
+        <span class="obra-tag tag-leg">Diseño Legislativo</span>
+        <h3>México Futuro 2026</h3>
+        <p>Marco constitucional y legislativo alternativo para México. 3 volúmenes en formato ePub y PDF. Incluye Red por el Planeta (iniciativa ambiental global). Co-autoría con IA.</p>
+        <p class="obra-year">2026 — Amazon KDP</p>
+      </div>
+
+      <div class="obra-card">
+        <span class="obra-tag tag-leg">Política Pública</span>
+        <h3>México Posible — Serie Legislativa</h3>
+        <p>Propuestas legislativas en energía, justicia, educación y derechos humanos para México. Múltiples volúmenes. Incluye LETEH 2025.</p>
+        <p class="obra-year">2024–2026</p>
+      </div>
+
+      <div class="obra-card">
+        <span class="obra-tag tag-lit">Literatura</span>
+        <h3>Serie "Nadie Nace Hetero"</h3>
+        <p>Análisis sociológico, filosófico y de derechos humanos sobre identidad sexual y diversidad. Publicado en Amazon KDP.</p>
+        <p class="obra-year">Publicado — Amazon KDP</p>
+      </div>
+
+      <div class="obra-card">
+        <span class="obra-tag tag-lit">Ficción Especulativa</span>
+        <h3>La Calle de las Sirenas</h3>
+        <p>Novela de realismo mágico / proyecto de film. Doce seres marinos del zodiaco, justicia ecológica. Manuscrito completo de 11 capítulos.</p>
+        <p class="obra-year">2025–2026</p>
+      </div>
+
+      <div class="obra-card">
+        <span class="obra-tag tag-lit">Universo Transmedia</span>
+        <h3>Silver Planet / Akú / Los ECM</h3>
+        <p>Universos de ficción especulativa transmedia. Narrativa, personajes y mitología originales. "El Enlace Galáctico-Sanguíneo" como obra derivada registrada.</p>
+        <p class="obra-year">2020–2026</p>
+      </div>
+
+      <div class="obra-card">
+        <span class="obra-tag tag-med">Medios · Realidad TV</span>
+        <h3>Ecosistema S-BLOCK 2026</h3>
+        <p>Universo de realidad TV e impacto social: La Casa de las Invertidas, El Intercambio, Academia de Investigadoras Trans, Banda IA Salud.</p>
+        <p class="obra-year">2025–2026</p>
+      </div>
+
+      <div class="obra-card">
+        <span class="obra-tag tag-tec">Tecnología · Patente</span>
+        <h3>MIRI-AM</h3>
+        <p>Documento de patente: tecnología vestible asistiva para personas con discapacidad. Propuesta de ingeniería inclusiva.</p>
+        <p class="obra-year">2026</p>
+      </div>
+
+      <div class="obra-card">
+        <span class="obra-tag tag-tec">Alerta Global</span>
+        <h3>SATS-Global</h3>
+        <p>Plataforma de alerta sísmica y volcánica global. Marco técnico y conceptual para monitoreo y prevención de desastres.</p>
+        <p class="obra-year">2024–2026</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- PUBLICACIONES KDP -->
+  <section id="publicaciones">
+    <p class="section-title">Publicaciones — Amazon KDP</p>
+    <table>
+      <thead>
+        <tr>
+          <th>Título / Serie</th>
+          <th>Temática</th>
+          <th>Estado</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>México Futuro 2026</strong> (3 vols.)</td>
+          <td>Marco constitucional y legislativo alternativo para México</td>
+          <td style="color:var(--accent2)">Publicado 2026</td>
+        </tr>
+        <tr>
+          <td><strong>Serie "Nadie Nace Hetero"</strong></td>
+          <td>Identidad sexual, diversidad, derechos humanos</td>
+          <td style="color:var(--accent2)">Publicado</td>
+        </tr>
+        <tr>
+          <td><strong>Obras Teoría Silva</strong></td>
+          <td>Geofísica especulativa, sincronismo planetario, ECM y conciencia</td>
+          <td style="color:var(--gold)">Publicado / En proceso</td>
+        </tr>
+        <tr>
+          <td><strong>El Enlace Galáctico-Sanguíneo</strong></td>
+          <td>Ficción especulativa — universo Los ECM</td>
+          <td style="color:#ff9090">Registrado</td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <!-- PROYECTOS ADICIONALES -->
+  <section id="proyectos">
+    <p class="section-title">Proyectos Adicionales Registrados</p>
+    <table>
+      <thead>
+        <tr><th>Proyecto</th><th>Descripción</th><th>Año</th></tr>
+      </thead>
+      <tbody>
+        <tr><td><strong>MEXCOIN / SALVAR COIN</strong></td><td>Propuesta de moneda digital trilateral México-China-África vía CIIT</td><td>2026</td></tr>
+        <tr><td><strong>CARBONOcoin</strong></td><td>Plataforma web de bonos de carbono, subastas en DKK. Código en GitHub.</td><td>2026</td></tr>
+        <tr><td><strong>Programa Energy Kids</strong></td><td>Educación energética trilingüe (ES/EN/ZH) para niños</td><td>2026</td></tr>
+        <tr><td><strong>SilvaCast App</strong></td><td>Aplicación de estudio de podcast. Desplegada en GitHub Pages.</td><td>2026</td></tr>
+        <tr><td><strong>Corrido "Despierta — El Código de la Verdad"</strong></td><td>Letra musical original. Corrido de impacto social.</td><td>2026</td></tr>
+        <tr><td><strong>La Justicia Rota</strong></td><td>Informe HTML sobre fallas sistémicas del sistema judicial mexicano y casos CIDH</td><td>2025–2026</td></tr>
+        <tr><td><strong>Teoría Silva (Ionosférica)</strong></td><td>Lanzamientos aeroespaciales y perturbaciones ionosféricas en fallas geológicas. Dataset 30 eventos 1997–2024.</td><td>2024–2026</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <!-- PLATAFORMAS -->
+  <section id="plataformas">
+    <p class="section-title">Plataformas Públicas</p>
+    <div class="links-row">
+      <a href="https://www.youtube.com/@MenteLogicaByManuelSilva" target="_blank" rel="noopener" class="link-btn btn-yt">
+        ▶ YouTube — @MenteLogicaByManuelSilva
+      </a>
+      <a href="https://github.com/presismomx-cyber" target="_blank" rel="noopener" class="link-btn btn-gh">
+        ⌥ GitHub — presismomx-cyber
+      </a>
+      <a href="https://www.amazon.com/s?k=Juan+Manuel+Silva+Rodriguez" target="_blank" rel="noopener" class="link-btn btn-kdp">
+        ★ Amazon KDP — Obras publicadas
+      </a>
+    </div>
+  </section>
+
+  <!-- LEGAL -->
+  <section id="legal">
+    <p class="section-title">Derechos de Autor y Condiciones de Uso</p>
+    <div class="legal-box">
+      <strong>© 2019–2026 Juan Manuel Silva Rodríguez. Todos los derechos reservados.</strong><br><br>
+      Todas las obras, marcos teóricos, propuestas, documentos, canciones, aplicaciones y contenidos descritos en este registro son de autoría y propiedad intelectual exclusiva de Juan Manuel Silva Rodríguez, desarrollados bajo la <strong>Silva Research Initiative</strong> y la marca <strong>MENTELOGICA</strong>.<br><br>
+      <strong>Marco legal aplicable:</strong> Ley Federal del Derecho de Autor (México) · Convenio de Berna · Acuerdo ADPIC/TRIPS (OMC) · T-MEC / USMCA Capítulo 20.<br><br>
+      Queda expresamente prohibida la reproducción total o parcial, distribución, modificación o uso comercial sin autorización escrita del autor. Los usos educativos y de divulgación sin fines de lucro <strong>con atribución explícita al autor</strong> son permitidos.<br><br>
+      Folio de registro interno: <strong>SRI-REG-2026-001</strong> · Fecha: 25 de mayo de 2026.
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <p><span>Juan Manuel Silva Rodríguez</span> &nbsp;·&nbsp; Silva Research Initiative &nbsp;·&nbsp; MENTELOGICA</p>
+  <p style="margin-top:6px">CDMX, México &nbsp;·&nbsp; SRI-REG-2026-001 &nbsp;·&nbsp; © 2026</p>
+</footer>
+
+</body>
+</html>
